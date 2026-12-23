@@ -50,7 +50,7 @@ footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border
   <nav><a href="/gympo_site/privacy/">Українська</a><a href="/gympo_site/privacy/en/" class="on">English</a><a href="/gympo_site/privacy/ru/">Русский</a><a href="/gympo_site/terms/en/">Terms of Use</a></nav>
 </header>
 <h1>Gympo Privacy Policy</h1>
-<p><em>Last updated: November 26, 2026</em></p>
+<p><em>Last updated: December 23, 2026</em></p>
 <p>Gympo is a training app. This document describes what data it collects, why, and
 who it is shared with. It is written to match what the app actually does.</p>
 <h2>In short</h2>
@@ -106,6 +106,17 @@ picture ceases to exist.</p>
 and the model name. The content of the request is not part of that record.</p>
 <p><strong>Reports.</strong> If you report a coach's reply, the text of that reply is stored
 separately so we can look into it and correct the AI's behaviour.</p>
+<h2>Apple Health (optional, starting with version 1.0.7)</h2>
+<p>If you connect Apple Health in Gympo settings, the app asks for permission in Apple’s window, and you choose what to allow:</p>
+<ul>
+<li><strong>read</strong>: weight, sleep, steps and resting heart rate;</li>
+<li><strong>write</strong>: finished workouts and an estimate of calories burned.</li>
+</ul>
+<p>Steps and resting heart rate are shown on the recovery screen and never leave your phone. Your weight goes into the weight log, and your sleep duration is filled into the morning check-in. From there they are treated like values you type in yourself: they are included in the cloud backup if you signed in, and in the short summary sent to the AI coach when you message it.</p>
+<p>We do not use Apple Health data for advertising, do not sell it and do not share it with Meta or RevenueCat. You can disconnect it in Gympo settings and withdraw permissions in the Health app.</p>
+<h2>Camera form check (test mode, starting with version 1.0.7)</h2>
+<p>When you check your form, the video is processed <strong>only on your phone</strong>. We do not receive the video, its frames or your body position, and we do not send them anywhere.</p>
+<p>Joint positions are found by the Google MediaPipe library, which runs on the phone. Google does not receive the videos themselves, but the library sends Google technical statistics: the app identifier, system version, the number and speed of analyses, and general characteristics of the processed media (for example, that it is a video).</p>
 <h2>Reminders and notifications</h2>
 <p>Workout and missed-day reminders are created and shown by the phone itself.
 Nothing is sent to a server for them.</p>
@@ -143,7 +154,7 @@ tracking prompt. The prompt appears once, after you choose a coach. You can
 change your choice at any time in iPhone Settings → Privacy & Security →
 Tracking.</p>
 <p>We do not send Meta your workouts, food log, weight, check-ins, photos, coach
-conversations or account email.</p>
+conversations, Apple Health data or account email.</p>
 <p>RevenueCat may pass Meta the fact that you started a trial or made a purchase
 (and its price), linked to the Meta anonymous identifier. This lets us see
 whether an ad led to a subscription.</p>
@@ -156,6 +167,7 @@ Gympo: there are no ads in the app at all.</p>
   pass us the data listed above.</li>
 <li><strong>Anthropic</strong> — processing AI coach requests and food photo recognition. The
   request text, the profile summary and the meal photo are sent.</li>
+<li><strong>Google (MediaPipe)</strong>: technical statistics about the library, if you use the form check. Videos and frames are not sent.</li>
 <li><strong>Expo</strong> — push notification delivery via Apple. The device's notification
 address and the notification text are sent.</li>
 <li><strong>Apple</strong>: subscription payments (handled entirely by Apple) and Apple Ads
